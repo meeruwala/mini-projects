@@ -1,2 +1,2 @@
 # mini-projects
-Python Projects  
+Python Projects: A collection of personal Python projects developed throughout high school to strengthen my programming skills, explore different areas of computer science, and apply theoretical knowledge to practical applications.  Through these projects, I aim to develop my skills in software development, algorithm design, data analysis, and problem-solving while building a portfolio that reflects my growth as a programmer.  ## Objectives  - Build practical and interactive applications. - Strengthen my understanding of Python fundamentals. - Explore new libraries, frameworks, and technologies. - Develop independent problem-solving and debugging skills. - Document my progress as a developer.
